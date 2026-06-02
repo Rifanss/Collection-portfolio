@@ -1,0 +1,6 @@
+{
+  "name": "التحصيل الذكي",
+  "description": "نظام لإدارة محفظة التحصيل الشهرية للديون المعدومة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
